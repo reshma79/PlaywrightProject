@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-06T18:40:34 IST" name="Default suite" finished-at="2026-04-06T19:37:23 IST" duration-ms="3409396">
+    <groups>
+    </groups>
+    <test started-at="2026-04-06T18:40:34 IST" name="Default test" finished-at="2026-04-06T19:37:23 IST" duration-ms="3409396">
+      <class name="Execution.DriverScript">
+        <test-method is-config="true" signature="setEnvironment()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:19 IST" name="setEnvironment" finished-at="2026-04-06T18:40:34 IST" duration-ms="15340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setEnvironment -->
+        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:37 IST" name="methodHeader" finished-at="2026-04-06T18:40:37 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@35cec305]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodHeader -->
+        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:37 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-06T19:37:23 IST" duration-ms="3406076" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"TestCase_Id":"TC_07","Criteria":"Update Info","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"UpdateMyInfo","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"5.0","Action":"VerifyProfilePicture","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png","Data_3":"","Data_4":"","Data_5":""}]}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1067)
+at org.testng.Assert.assertEquals(Assert.java:1031)
+at org.testng.Assert.assertEquals(Assert.java:1077)
+at GUI.EmployeePage.verifyProfileImage(Unknown Source)
+at Execution.DriverScript.executeKeyword(DriverScript.java:145)
+at Execution.DriverScript.executeCase(DriverScript.java:82)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeCase -->
+        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T19:37:23 IST" name="methodFooter" finished-at="2026-04-06T19:37:23 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodFooter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T19:37:23 IST" name="tearDown" finished-at="2026-04-06T19:37:26 IST" duration-ms="2725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Execution.DriverScript -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

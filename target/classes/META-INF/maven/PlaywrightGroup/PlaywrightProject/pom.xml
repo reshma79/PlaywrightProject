@@ -1,0 +1,82 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+		xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>PlaywrightGroup</groupId>
+  <artifactId>PlaywrightProject</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  
+  
+	<properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>${maven.compiler.source}</maven.compiler.target>
+  
+    	<!-- Java Version -->
+		<maven.compiler.source>17</maven.compiler.source>
+		<maven.compiler.target>17</maven.compiler.target>
+
+		<!-- Framework Versions -->
+		<testng.version>7.8.0</testng.version>
+		<log4j.version>2.25.4</log4j.version>
+		<apache.version>5.2.5</apache.version>
+		<fasterxml.version>2.17.0</fasterxml.version>
+		<reportportal.testng.version>5.6.7</reportportal.testng.version>
+		<reportportal.log4j.version>5.4.0</reportportal.log4j.version>
+		<playwright.version>1.58.0</playwright.version>
+		
+
+    </properties>
+
+    <dependencies>
+  
+		<dependency>
+            <groupId>com.epam.reportportal</groupId>
+            <artifactId>agent-java-testng</artifactId>
+            <version>${reportportal.testng.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.epam.reportportal</groupId>
+            <artifactId>logger-java-log4j</artifactId>
+            <version>${reportportal.log4j.version}</version>
+        </dependency>
+
+	    <dependency>
+	        <groupId>org.testng</groupId>
+	        <artifactId>testng</artifactId>
+	        <version>${testng.version}</version>
+	    </dependency>
+
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j2-impl</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+            <version>${log4j.version}</version>
+        </dependency> 
+         
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+		    <artifactId>poi-ooxml</artifactId>
+		    <version>${apache.version}</version>
+		</dependency>
+		
+		<dependency>
+		    <groupId>com.fasterxml.jackson.core</groupId>
+		    <artifactId>jackson-databind</artifactId>
+		    <version>${fasterxml.version}</version>
+		</dependency>
+
+		<dependency>
+		    <groupId>com.microsoft.playwright</groupId>
+		    <artifactId>playwright</artifactId>
+		    <version>${playwright.version}</version> <!-- use latest -->
+		</dependency>
+		
+    </dependencies>
+  
+</project>

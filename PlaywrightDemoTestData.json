@@ -1,0 +1,396 @@
+[ {
+  "TestCase_Id" : "TC_01",
+  "Criteria" : "Login and Logout",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "VerifyText",
+    "Data_1" : "Dashboard",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "Logout",
+    "Data_1" : "logout",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "6.0",
+    "Action" : "VerifyText",
+    "Data_1" : "Login",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_02",
+  "Criteria" : "Add Employee",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "AddEmployee",
+    "Data_1" : "Shown",
+    "Data_2" : "Peter",
+    "Data_3" : "Doe",
+    "Data_4" : "098524",
+    "Data_5" : "Shownpd098524"
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "VerifyText",
+    "Data_1" : "Shown Doe",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_03",
+  "Criteria" : "Search Employee",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "SearchEmployee",
+    "Data_1" : "John Doe",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "VerifyEmployeeGrid",
+    "Data_1" : "098524",
+    "Data_2" : "Shown Peter",
+    "Data_3" : "Doe",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_04",
+  "Criteria" : "Admin User Creation",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "Click",
+    "Data_1" : "Admin_Menu",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "Click",
+    "Data_1" : "AddUser",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "6.0",
+    "Action" : "FillAdminUserForm",
+    "Data_1" : "Admin",
+    "Data_2" : "John Doe",
+    "Data_3" : "john123",
+    "Data_4" : "Pass@123",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "7.0",
+    "Action" : "Click",
+    "Data_1" : "SaveButton",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "8.0",
+    "Action" : "VerifyText",
+    "Data_1" : "UserList",
+    "Data_2" : "john123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_05",
+  "Criteria" : "End to End Flow",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "AddEmployee",
+    "Data_1" : "Alice",
+    "Data_2" : "Smith",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "AddAdminUser",
+    "Data_1" : "Admin",
+    "Data_2" : "Alice Smith",
+    "Data_3" : "alice123",
+    "Data_4" : "Pass@123",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "6.0",
+    "Action" : "SearchEmployee",
+    "Data_1" : "Alice",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "7.0",
+    "Action" : "VerifyEmployeeGrid",
+    "Data_1" : "",
+    "Data_2" : "Alice",
+    "Data_3" : "Smith",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "8.0",
+    "Action" : "Logout",
+    "Data_1" : "",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_06",
+  "Criteria" : "Dashboard Content Validation",
+  "Execute" : "N",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "VerifyText",
+    "Data_1" : "Dashboard",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "VerifyDashboardWidgets",
+    "Data_1" : "TimeAtWork",
+    "Data_2" : "MyActions",
+    "Data_3" : "QuickLaunch",
+    "Data_4" : "BuzzLatestPosts",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "6.0",
+    "Action" : "VerifyChartPresence",
+    "Data_1" : "EmployeeDistributionChart",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "7.0",
+    "Action" : "VerifyChartLabels",
+    "Data_1" : "EmployeeDistribution",
+    "Data_2" : "Engineering",
+    "Data_3" : "HR",
+    "Data_4" : "Sales",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "8.0",
+    "Action" : "VerifyGraphLoaded",
+    "Data_1" : "CanvasChart",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+}, {
+  "TestCase_Id" : "TC_07",
+  "Criteria" : "Update Info",
+  "Execute" : "Y",
+  "steps" : [ {
+    "Step_No" : "1.0",
+    "Action" : "LaunchBrowser",
+    "Data_1" : "chromium",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "2.0",
+    "Action" : "Navigate",
+    "Data_1" : "https://opensource-demo.orangehrmlive.com/",
+    "Data_2" : "",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "3.0",
+    "Action" : "Login",
+    "Data_1" : "Admin",
+    "Data_2" : "admin123",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "4.0",
+    "Action" : "UpdateMyInfo",
+    "Data_1" : "profile picture",
+    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  }, {
+    "Step_No" : "5.0",
+    "Action" : "VerifyProfilePicture",
+    "Data_1" : "profile picture",
+    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png",
+    "Data_3" : "",
+    "Data_4" : "",
+    "Data_5" : ""
+  } ]
+} ]
