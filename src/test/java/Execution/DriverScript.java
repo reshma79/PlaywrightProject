@@ -15,8 +15,6 @@ import GUI.EmployeePage;
 import GUI.LoginPage;
 import GUI.PageOperation;
 
-//import DataSet.DataProviderClass;
-
 public class DriverScript extends BaseTest implements ITest {
 
 	private static final Logger LOGGER = LogManager.getLogger(DriverScript.class);
@@ -87,6 +85,8 @@ public class DriverScript extends BaseTest implements ITest {
     		}
     	}catch(Exception e) {
     		e.printStackTrace();
+    		PageOperation objPage = new PageOperation(page);
+    		objPage.screenshot();
     		page.navigate("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index");
     	}
     }

@@ -1,5 +1,6 @@
 package Execution;
 
+import com.epam.reportportal.service.ReportPortal;
 import com.epam.reportportal.testng.ReportPortalTestNGListener;
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
@@ -9,6 +10,7 @@ import com.microsoft.playwright.Playwright;
 import com.microsoft.playwright.Tracing;
 
 import java.nio.file.Paths;
+import java.util.Date;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -40,7 +42,7 @@ public class BaseTest{//
 		  .setSources(true));
 		
 		page = context.newPage();
-		
+		ReportPortal.emitLog("DEBUG LOG CHECK", "INFO", new Date());
 	}
 	
 	@AfterSuite

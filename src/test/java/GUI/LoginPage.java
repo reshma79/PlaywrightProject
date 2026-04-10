@@ -16,20 +16,33 @@ public class LoginPage {
 
 	private Page page;
 	
+	private Locator USERNAME;
+	private Locator PASSWORD;
+	private Locator LOGIN;
+	private Locator LOGOUT;
+	private Locator PROFILE_PICTURE;
+	
 	public LoginPage(Page page) {
 		this.page = page;
+		
+		USERNAME = page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("username"));
+		PASSWORD = page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("password"));
+		LOGIN = page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Login"));
+		LOGOUT = page.getByRole(AriaRole.MENUITEM, new Page.GetByRoleOptions().setName("Logout"));
+		PROFILE_PICTURE = page.locator("//span[@class='oxd-userdropdown-tab']//img[@alt='profile picture']");
 	}
 
 	@Step("Login Page : {0}")
 	public void login(JsonNode objJson) {
     	LOGGER.info(System.getProperty("CASE_KEY")+"I am in method "+ getClass().getName().toString() 
     			+ "->" + Thread.currentThread().getStackTrace()[1].getMethodName());
-        page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("username")).click();
-        page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("username")).fill(objJson.get("Data_1").asText());
-        page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("password")).click();
-        page.getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("password")).fill(objJson.get("Data_2").asText());
-        page.getByRole(AriaRole.BUTTON, new Page.GetByRoleOptions().setName("Login")).click();
+//    	USERNAME.click();
+    	USERNAME.fill(objJson.get("Data_1").asText());
+//    	PASSWORD.click();
+    	PASSWORD.fill(objJson.get("Data_2").asText());
+    	LOGIN.click();
 
+        LOGGER.info("Login successful");
 	}
 
 	@Step("Login with New Password : {0}")
@@ -43,11 +56,9 @@ public class LoginPage {
     	LOGGER.info(System.getProperty("CASE_KEY")+"I am in method "+ getClass().getName().toString() 
     			+ "->" + Thread.currentThread().getStackTrace()[1].getMethodName());
 
-    	Locator profilePicture = page.locator("//span[@class='oxd-userdropdown-tab']//img[@alt='profile picture']");
-    	profilePicture.click();
-    	Locator logout = page.getByRole(AriaRole.MENUITEM, new Page.GetByRoleOptions().setName("Logout"));
-    	assertThat(logout).isVisible();
-    	logout.click();
-        		
+    	PROFILE_PICTURE.click();
+    	assertThat(LOGOUT).isVisible();
+    	LOGOUT.click();
+    	LOGGER.info("Logout successful");
 	}
 }

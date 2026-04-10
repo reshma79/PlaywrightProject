@@ -1,51 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-06T18:40:34 IST" name="Default suite" finished-at="2026-04-06T19:37:23 IST" duration-ms="3409396">
+  <suite started-at="2026-04-10T13:56:21 IST" name="Default suite" finished-at="2026-04-10T13:57:33 IST" duration-ms="71093">
     <groups>
     </groups>
-    <test started-at="2026-04-06T18:40:34 IST" name="Default test" finished-at="2026-04-06T19:37:23 IST" duration-ms="3409396">
+    <test started-at="2026-04-10T13:56:21 IST" name="Default test" finished-at="2026-04-10T13:57:33 IST" duration-ms="71093">
       <class name="Execution.DriverScript">
-        <test-method is-config="true" signature="setEnvironment()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:19 IST" name="setEnvironment" finished-at="2026-04-06T18:40:34 IST" duration-ms="15340" status="PASS">
+        <test-method is-config="true" signature="setEnvironment()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:07 IST" name="setEnvironment" finished-at="2026-04-10T13:56:21 IST" duration-ms="14480" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setEnvironment -->
-        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:37 IST" name="methodHeader" finished-at="2026-04-06T18:40:37 IST" duration-ms="7" status="PASS">
+        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:25 IST" name="methodHeader" finished-at="2026-04-10T13:56:25 IST" duration-ms="4" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[Ljava.lang.Object;@35cec305]]>
+                <![CDATA[[Ljava.lang.Object;@3e26482]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- methodHeader -->
-        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T18:40:37 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-06T19:37:23 IST" duration-ms="3406076" status="FAIL">
+        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:25 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:56:43 IST" duration-ms="17728" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{"TestCase_Id":"TC_07","Criteria":"Update Info","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"UpdateMyInfo","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"5.0","Action":"VerifyProfilePicture","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png","Data_3":"","Data_4":"","Data_5":""}]}]]>
+                <![CDATA[{"TestCase_Id":"TC_01","Criteria":"Login and Logout","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"VerifyText","Data_1":"Dashboard","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"5.0","Action":"Logout","Data_1":"logout","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"6.0","Action":"VerifyText","Data_1":"Login","Data_2":"","Data_3":"","Data_4":"","Data_5":""}]}]]>
               </value>
             </param>
           </params>
-          <exception class="java.lang.AssertionError">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeCase -->
+        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="methodFooter" finished-at="2026-04-10T13:56:43 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodFooter -->
+        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="methodHeader" finished-at="2026-04-10T13:56:43 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@7cfb0c4c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodHeader -->
+        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:56:58 IST" duration-ms="14840" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"TestCase_Id":"TC_02","Criteria":"Add Employee","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"AddEmployee","Data_1":"Shown","Data_2":"Peter","Data_3":"Doe","Data_4":"098524","Data_5":"Shownpd098524"},{"Step_No":"5.0","Action":"VerifyText","Data_1":"Shown Doe","Data_2":"","Data_3":"","Data_4":"","Data_5":""}]}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.opentest4j.AssertionFailedError">
             <message>
-              <![CDATA[expected [true] but found [false]]]>
+              <![CDATA[Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Shown Doe"))
+    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/210" navigation to finish...]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertEqualsImpl(Assert.java:150)
-at org.testng.Assert.assertEquals(Assert.java:132)
-at org.testng.Assert.assertEquals(Assert.java:1067)
-at org.testng.Assert.assertEquals(Assert.java:1031)
-at org.testng.Assert.assertEquals(Assert.java:1077)
-at GUI.EmployeePage.verifyProfileImage(Unknown Source)
-at Execution.DriverScript.executeKeyword(DriverScript.java:145)
-at Execution.DriverScript.executeCase(DriverScript.java:82)
+              <![CDATA[org.opentest4j.AssertionFailedError: Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" with timeout 5000ms
+  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Shown Doe"))
+    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/210" navigation to finish...
+at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
+at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
+at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:471)
+at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:466)
+at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:845)
+at GUI.PageOperation.verifyText(PageOperation.java:82)
+at Execution.DriverScript.executeKeyword(DriverScript.java:130)
+at Execution.DriverScript.executeCase(DriverScript.java:80)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -76,15 +110,41 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+          </exception> <!-- org.opentest4j.AssertionFailedError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- executeCase -->
-        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T19:37:23 IST" name="methodFooter" finished-at="2026-04-06T19:37:23 IST" duration-ms="6" status="PASS">
+        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="methodFooter" finished-at="2026-04-10T13:56:58 IST" duration-ms="4" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- methodFooter -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Execution.DriverScript@2dca0d64]" started-at="2026-04-06T19:37:23 IST" name="tearDown" finished-at="2026-04-06T19:37:26 IST" duration-ms="2725" status="PASS">
+        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="methodHeader" finished-at="2026-04-10T13:56:58 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@6b37df8e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodHeader -->
+        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:57:32 IST" duration-ms="34327" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"TestCase_Id":"TC_07","Criteria":"Update Info","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"UpdateMyInfo","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"5.0","Action":"VerifyProfilePicture","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png","Data_3":"","Data_4":"","Data_5":""}]}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeCase -->
+        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:57:33 IST" name="methodFooter" finished-at="2026-04-10T13:57:33 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodFooter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:57:34 IST" name="tearDown" finished-at="2026-04-10T13:57:36 IST" duration-ms="2272" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

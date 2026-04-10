@@ -1,7 +1,7 @@
 [ {
   "TestCase_Id" : "TC_01",
   "Criteria" : "Login and Logout",
-  "Execute" : "N",
+  "Execute" : "Y",
   "steps" : [ {
     "Step_No" : "1.0",
     "Action" : "LaunchBrowser",
@@ -54,7 +54,7 @@
 }, {
   "TestCase_Id" : "TC_02",
   "Criteria" : "Add Employee",
-  "Execute" : "N",
+  "Execute" : "Y",
   "steps" : [ {
     "Step_No" : "1.0",
     "Action" : "LaunchBrowser",
@@ -127,7 +127,7 @@
   }, {
     "Step_No" : "4.0",
     "Action" : "SearchEmployee",
-    "Data_1" : "John Doe",
+    "Data_1" : "Shown Doe",
     "Data_2" : "",
     "Data_3" : "",
     "Data_4" : "",
@@ -380,7 +380,7 @@
     "Step_No" : "4.0",
     "Action" : "UpdateMyInfo",
     "Data_1" : "profile picture",
-    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png",
+    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png",
     "Data_3" : "",
     "Data_4" : "",
     "Data_5" : ""
@@ -388,7 +388,7 @@
     "Step_No" : "5.0",
     "Action" : "VerifyProfilePicture",
     "Data_1" : "profile picture",
-    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_1.png",
+    "Data_2" : "C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png",
     "Data_3" : "",
     "Data_4" : "",
     "Data_5" : ""

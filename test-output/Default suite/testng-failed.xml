@@ -6,7 +6,7 @@
       <class name="Execution.DriverScript">
         <methods>
           <include name="methodHeader"/>
-          <include name="executeCase" invocation-numbers="0"/>
+          <include name="executeCase" invocation-numbers="1"/>
           <include name="tearDown"/>
           <include name="setEnvironment"/>
           <include name="methodFooter"/>

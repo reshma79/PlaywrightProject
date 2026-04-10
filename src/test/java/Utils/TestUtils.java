@@ -133,6 +133,8 @@ public class TestUtils {
 			e.printStackTrace();
 		}
 		
+		LOGGER.info("Image Comparision Done");
+		
 		return compare;
 	}
 
@@ -159,12 +161,14 @@ public class TestUtils {
             // Save as PNG
             ImageIO.write(bufferedImage, "png", new File(filePath));
 
-            System.out.println("Image saved as PNG: " + filePath);
+            LOGGER.info("Image saved as PNG: " + filePath);
 
         } else {
+            LOGGER.error("No image found in clipboard!");
             throw new RuntimeException("No image found in clipboard!");
         }
     	}catch(Exception e){
+    		LOGGER.error("Other Exception : "+e.getMessage());
     		e.printStackTrace();
     	}
     }
