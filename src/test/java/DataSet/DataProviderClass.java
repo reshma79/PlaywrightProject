@@ -1,4 +1,4 @@
-package DataSet;
+package dataset;
 
 import java.io.File;
 import java.io.IOException;
@@ -13,8 +13,8 @@ import org.testng.annotations.DataProvider;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
-import Execution.DriverScript;
-import Utils.TestUtils;
+import execution.DriverScript;
+import utils.TestUtils;
 
 public class DataProviderClass {
 

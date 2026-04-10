@@ -1,4 +1,4 @@
-package GUI;
+package pages;
 
 import static org.testng.Assert.assertEquals;
 
@@ -13,7 +13,7 @@ import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 import com.microsoft.playwright.options.AriaRole;
 
-import Utils.TestUtils;
+import utils.TestUtils;
 
 public class EmployeePage {
 

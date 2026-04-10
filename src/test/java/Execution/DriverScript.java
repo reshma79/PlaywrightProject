@@ -1,4 +1,4 @@
-package Execution;
+package execution;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -11,9 +11,10 @@ import org.testng.annotations.Test;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 
-import GUI.EmployeePage;
-import GUI.LoginPage;
-import GUI.PageOperation;
+import base.BaseTest;
+import pages.EmployeePage;
+import pages.LoginPage;
+import pages.PageOperation;
 
 public class DriverScript extends BaseTest implements ITest {
 
@@ -49,7 +50,7 @@ public class DriverScript extends BaseTest implements ITest {
 //		LOGGER.info("----------------------------TEST END----------------------------------");
 //	}
 
-    @Test (dataProvider = "data", dataProviderClass = DataSet.DataProviderClass.class, description = "Regression Test")
+    @Test (dataProvider = "data", dataProviderClass = dataset.DataProviderClass.class, description = "Regression Test")
     public void executeCase(Object obj) {
     	
     	LOGGER.info("I am in method "+ getClass().getName().toString() 

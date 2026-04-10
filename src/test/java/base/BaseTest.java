@@ -1,4 +1,4 @@
-package Execution;
+package base;
 
 import com.epam.reportportal.service.ReportPortal;
 import com.epam.reportportal.testng.ReportPortalTestNGListener;
