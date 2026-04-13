@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration packages="com.epam.ta.reportportal.log4j.appender" status="WARN">
+<!--<Configuration packages="com.epam.ta.reportportal.log4j.appender" status="WARN">-->
+<?xml-model href="log4j2.dtd"?>
+<Configuration status="WARN">
     <Appenders>
         <Console name="ConsoleAppender" target="SYSTEM_OUT">
             <PatternLayout
@@ -23,5 +25,6 @@
             <AppenderRef ref="ConsoleAppender"/>
             <AppenderRef ref="ReportPortalAppender"/>
         </Logger>
+        <Logger name="com.epam.reportportal" level="debug"/>
     </Loggers>
 </Configuration>

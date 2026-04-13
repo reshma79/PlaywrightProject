@@ -4,7 +4,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.testng.ITest;
 import org.testng.annotations.AfterMethod;
-import org.testng.annotations.AfterTest;
+//import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -25,7 +25,10 @@ public class DriverScript extends BaseTest implements ITest {
 	@Override
 	public String getTestName() {
 		// TODO Auto-generated method stub
-		return testName.get();
+		if(testName.get() ==null)
+			return "Not in test";
+		else
+			return testName.get();
 	}
 	
 	@BeforeMethod(alwaysRun = true)

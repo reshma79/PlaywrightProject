@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-10T13:56:21 IST" name="Default suite" finished-at="2026-04-10T13:57:33 IST" duration-ms="71093">
+  <suite started-at="2026-04-13T17:22:36 IST" name="Suite" finished-at="2026-04-13T17:22:47 IST" duration-ms="10972">
     <groups>
     </groups>
-    <test started-at="2026-04-10T13:56:21 IST" name="Default test" finished-at="2026-04-10T13:57:33 IST" duration-ms="71093">
-      <class name="Execution.DriverScript">
-        <test-method is-config="true" signature="setEnvironment()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:07 IST" name="setEnvironment" finished-at="2026-04-10T13:56:21 IST" duration-ms="14480" status="PASS">
+    <test started-at="2026-04-13T17:22:36 IST" name="Test" finished-at="2026-04-13T17:22:47 IST" duration-ms="10972">
+      <class name="execution.DriverScript">
+        <test-method is-config="true" signature="setEnvironment()[pri:0, instance:execution.DriverScript@cfbc8e8]" started-at="2026-04-13T17:22:26 IST" name="setEnvironment" test-instance-name="Not in test" finished-at="2026-04-13T17:22:36 IST" duration-ms="10494" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setEnvironment -->
-        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:25 IST" name="methodHeader" finished-at="2026-04-10T13:56:25 IST" duration-ms="4" status="PASS">
+        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:execution.DriverScript@cfbc8e8]" started-at="2026-04-13T17:22:39 IST" name="methodHeader" test-instance-name="Not in test" finished-at="2026-04-13T17:22:39 IST" duration-ms="6" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[Ljava.lang.Object;@3e26482]]>
+                <![CDATA[[Ljava.lang.Object;@629e8212]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- methodHeader -->
-        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:25 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:56:43 IST" duration-ms="17728" status="PASS">
+        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:execution.DriverScript@cfbc8e8]" started-at="2026-04-13T17:22:39 IST" name="executeCase" description="Regression Test" data-provider="data" test-instance-name="Not in test" finished-at="2026-04-13T17:22:47 IST" duration-ms="8182" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -33,122 +33,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- executeCase -->
-        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="methodFooter" finished-at="2026-04-10T13:56:43 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="methodFooter()[pri:0, instance:execution.DriverScript@cfbc8e8]" started-at="2026-04-13T17:22:47 IST" name="methodFooter" test-instance-name="Not in test" finished-at="2026-04-13T17:22:47 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- methodFooter -->
-        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="methodHeader" finished-at="2026-04-10T13:56:43 IST" duration-ms="2" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[Ljava.lang.Object;@7cfb0c4c]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- methodHeader -->
-        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:43 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:56:58 IST" duration-ms="14840" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{"TestCase_Id":"TC_02","Criteria":"Add Employee","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"AddEmployee","Data_1":"Shown","Data_2":"Peter","Data_3":"Doe","Data_4":"098524","Data_5":"Shownpd098524"},{"Step_No":"5.0","Action":"VerifyText","Data_1":"Shown Doe","Data_2":"","Data_3":"","Data_4":"","Data_5":""}]}]]>
-              </value>
-            </param>
-          </params>
-          <exception class="org.opentest4j.AssertionFailedError">
-            <message>
-              <![CDATA[Locator expected to be visible
-Error: element(s) not found
-Call log:
-  - Assert "isVisible" with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Shown Doe"))
-    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/210" navigation to finish...]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.opentest4j.AssertionFailedError: Locator expected to be visible
-Error: element(s) not found
-Call log:
-  - Assert "isVisible" with timeout 5000ms
-  - waiting for getByRole(AriaRole.HEADING, new Page.GetByRoleOptions().setName("Shown Doe"))
-    - waiting for" https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/210" navigation to finish...
-at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:69)
-at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
-at com.microsoft.playwright.impl.LocatorAssertionsImpl.expectTrue(LocatorAssertionsImpl.java:471)
-at com.microsoft.playwright.impl.LocatorAssertionsImpl.isVisible(LocatorAssertionsImpl.java:466)
-at com.microsoft.playwright.assertions.LocatorAssertions.isVisible(LocatorAssertions.java:845)
-at GUI.PageOperation.verifyText(PageOperation.java:82)
-at Execution.DriverScript.executeKeyword(DriverScript.java:130)
-at Execution.DriverScript.executeCase(DriverScript.java:80)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.opentest4j.AssertionFailedError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- executeCase -->
-        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="methodFooter" finished-at="2026-04-10T13:56:58 IST" duration-ms="4" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- methodFooter -->
-        <test-method is-config="true" signature="methodHeader([Ljava.lang.Object;)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="methodHeader" finished-at="2026-04-10T13:56:58 IST" duration-ms="7" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[Ljava.lang.Object;@6b37df8e]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- methodHeader -->
-        <test-method signature="executeCase(java.lang.Object)[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:56:58 IST" name="executeCase" description="Regression Test" data-provider="data" finished-at="2026-04-10T13:57:32 IST" duration-ms="34327" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{"TestCase_Id":"TC_07","Criteria":"Update Info","Execute":"Y","steps":[{"Step_No":"1.0","Action":"LaunchBrowser","Data_1":"chromium","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"2.0","Action":"Navigate","Data_1":"https://opensource-demo.orangehrmlive.com/","Data_2":"","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"3.0","Action":"Login","Data_1":"Admin","Data_2":"admin123","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"4.0","Action":"UpdateMyInfo","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png","Data_3":"","Data_4":"","Data_5":""},{"Step_No":"5.0","Action":"VerifyProfilePicture","Data_1":"profile picture","Data_2":"C:\\Users\\HP\\Downloads\\ProfilePhoto_2.png","Data_3":"","Data_4":"","Data_5":""}]}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- executeCase -->
-        <test-method is-config="true" signature="methodFooter()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:57:33 IST" name="methodFooter" finished-at="2026-04-10T13:57:33 IST" duration-ms="8" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- methodFooter -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Execution.DriverScript@66fdec9]" started-at="2026-04-10T13:57:34 IST" name="tearDown" finished-at="2026-04-10T13:57:36 IST" duration-ms="2272" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:execution.DriverScript@cfbc8e8]" started-at="2026-04-13T17:22:47 IST" name="tearDown" test-instance-name="Not in test" finished-at="2026-04-13T17:22:48 IST" duration-ms="976" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- Execution.DriverScript -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      </class> <!-- execution.DriverScript -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>

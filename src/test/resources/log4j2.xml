@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration packages="com.epam.ta.reportportal.log4j.appender" status="WARN">
-    <Appenders>
+<Configuration packages="com.epam.ta.reportportal.log4j.appender" status="WARN"> 
+	<Appenders>
         <Console name="ConsoleAppender" target="SYSTEM_OUT">
             <PatternLayout
                     pattern="%d [%t] %-5level %logger{36} - %msg%n%throwable"/>
@@ -23,5 +23,6 @@
             <AppenderRef ref="ConsoleAppender"/>
             <AppenderRef ref="ReportPortalAppender"/>
         </Logger>
+        <Logger name="com.epam.reportportal" level="debug"/>
     </Loggers>
 </Configuration>

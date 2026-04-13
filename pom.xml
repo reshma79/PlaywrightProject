@@ -9,8 +9,8 @@
   
 	<properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>${maven.compiler.source}</maven.compiler.target>
+        <maven.compiler.source>${maven.compiler.source}</maven.compiler.source>
+        <maven.compiler.target>${maven.compiler.target}</maven.compiler.target>
   
     	<!-- Java Version -->
 		<maven.compiler.source>17</maven.compiler.source>
@@ -21,10 +21,10 @@
 		<log4j.version>2.25.4</log4j.version>
 		<apache.version>5.2.5</apache.version>
 		<fasterxml.version>2.17.0</fasterxml.version>
-		<reportportal.testng.version>5.6.7</reportportal.testng.version>
+		<reportportal.testng.version>5.6.8</reportportal.testng.version>
 		<reportportal.log4j.version>5.4.0</reportportal.log4j.version>
 		<playwright.version>1.58.0</playwright.version>
-		
+		<surefire.version>3.5.4</surefire.version>
 
     </properties>
 
@@ -79,4 +79,14 @@
 		
     </dependencies>
   
+      <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>${surefire.version}</version>
+            </plugin>
+        </plugins>
+      </build>
+                
 </project>

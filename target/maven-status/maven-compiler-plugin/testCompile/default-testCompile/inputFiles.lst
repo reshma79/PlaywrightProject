@@ -1,6 +1,7 @@
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\DataSet\DataProviderClass.java
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\Execution\BaseTest.java
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\Execution\DriverScript.java
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\GUI\LoginPage.java
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\GUI\PageOperation.java
-C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\Utils\TestUtils.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\base\BaseTest.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\dataset\DataProviderClass.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\execution\DriverScript.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\pages\EmployeePage.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\pages\LoginPage.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\pages\PageOperation.java
+C:\RSP\EclipseProjects\PlaywrightProject\src\test\java\utils\TestUtils.java

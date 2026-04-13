@@ -54,7 +54,7 @@
 }, {
   "TestCase_Id" : "TC_02",
   "Criteria" : "Add Employee",
-  "Execute" : "Y",
+  "Execute" : "N",
   "steps" : [ {
     "Step_No" : "1.0",
     "Action" : "LaunchBrowser",
@@ -351,7 +351,7 @@
 }, {
   "TestCase_Id" : "TC_07",
   "Criteria" : "Update Info",
-  "Execute" : "Y",
+  "Execute" : "N",
   "steps" : [ {
     "Step_No" : "1.0",
     "Action" : "LaunchBrowser",

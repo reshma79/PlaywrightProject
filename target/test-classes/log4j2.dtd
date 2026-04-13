@@ -1,0 +1,19 @@
+<!ELEMENT Configuration (Appenders,Loggers)>
+<!ATTLIST Configuration status NMTOKEN #REQUIRED>
+<!ELEMENT Appenders (Console,ReportPortalLog4j2Appender)>
+<!ELEMENT Console (PatternLayout)>
+<!ATTLIST Console name NMTOKEN #REQUIRED>
+<!ATTLIST Console target NMTOKEN #REQUIRED>
+<!ELEMENT PatternLayout EMPTY>
+<!ATTLIST PatternLayout pattern CDATA #REQUIRED>
+<!ELEMENT ReportPortalLog4j2Appender (PatternLayout)>
+<!ATTLIST ReportPortalLog4j2Appender name NMTOKEN #REQUIRED>
+<!ELEMENT Loggers (Root,Logger+)>
+<!ELEMENT Root (AppenderRef+)>
+<!ATTLIST Root level NMTOKEN #REQUIRED>
+<!ELEMENT AppenderRef EMPTY>
+<!ATTLIST AppenderRef ref NMTOKEN #REQUIRED>
+<!ELEMENT Logger (AppenderRef*)>
+<!ATTLIST Logger name NMTOKEN #REQUIRED>
+<!ATTLIST Logger level NMTOKEN #REQUIRED>
+<!ATTLIST Logger additivity NMTOKEN #IMPLIED>
